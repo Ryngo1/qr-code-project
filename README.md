@@ -20,7 +20,7 @@ This project recreates the QR code component from the Frontend Mentor challenge.
 
 ### Screenshot
 
-![Screenshot of the QR code component](./screenshot.jpg)
+![Screenshot of the QR code component](./images/result.png)
 
 ## My process
 
